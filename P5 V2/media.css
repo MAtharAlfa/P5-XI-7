@@ -1,0 +1,237 @@
+/* Desktop container utility class: */
+.container {
+  max-width: 1536px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 0.5rem;
+  padding-right: 0.5rem;
+}
+
+/* 2xl */
+@media (max-width: 1536px) {
+  .container {
+    max-width: 1280px;
+  }
+  h1 {
+    font-size: 3.2rem;
+  }
+  #MainTxt {
+    font-size: 20px;
+    text-align: justify;
+  }
+  .table-content {
+    margin: 100px;
+    margin-top: 20px;
+    padding: 20px;
+    border-radius: 10px;
+    width: 100%;
+    row-gap: 10px;
+    column-gap: 5px;
+  }
+  .table-container-content {
+    flex-basis: 540px;
+    padding: 10px;
+    gap: 30px;
+    border: 2px;
+  }
+  .table-container-content a {
+    font-size: 20px;
+    font-weight: 800;
+  }
+  .fixed-navbar a {
+    font-size: 20px;
+  }
+  .num-img {
+    width: 32px;
+  }
+  .hero {
+    padding-top: 100px;
+    padding-bottom: 100px;
+  }
+  .cover img {
+    width: 600px;
+  }
+  .latbel {
+    max-height: 500px;
+    gap: 75px;
+    padding-left: 100px;
+    padding-right: 100px;
+    padding-bottom: 100px;
+    font-size: 20px;
+  }
+  .containerbawah {
+    gap: 100px 50px;
+    padding: 100px 50px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    box-sizing: border-box;
+  }
+
+  .containerbawah .card {
+    width: 355px;
+    height: 350px;
+    border-radius: 25px;
+    transition: 0.4s;
+    box-shadow: 0 35px 80px rgba(0, 0, 0, 0.15);
+    background: white;
+    position: relative;
+  }
+
+  .containerbawah .card:hover {
+    height: 400px;
+  }
+
+  .containerbawah .card .imgbx {
+    position: absolute;
+    top: 15px;
+    width: 300px;
+    height: 220px;
+    background: #333;
+    border-radius: 10px;
+    transition: 0.6s;
+    margin-left: 27px;
+  }
+  .containerbawah .card:hover .imgbx {
+    top: -100px;
+    scale: 0.75;
+    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.2);
+  }
+
+  .containerbawah .card .imgbx img {
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+  }
+  .containerbawah .card .content {
+    width: 100%;
+    padding: 0 30px;
+    top: 250px;
+    height: 30px;
+  }
+  .containerbawah .card:hover .content {
+    top: 150px;
+    height: 240px;
+  }
+  .containerbawah h2 {
+    font-size: 20px;
+    margin-left: -40px;
+    font-weight: 700;
+  }
+  .containerbawah p {
+    font-size: 13px;
+  }
+  iframe {
+    margin: 20px;
+    width: 560px;
+    height: 315px;
+  }
+  #logo-alcent {
+    width: 60px;
+    height: 60px;
+    margin-bottom: 10px;
+    object-fit: cover;
+  }
+  #logo-kelas {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+  }
+}
+
+/* xl */
+@media (max-width: 1280px) {
+  .container {
+    max-width: 1024px;
+  }
+  .table-container-content {
+    flex-basis: 450px;
+    padding: 10px;
+    gap: 30px;
+    border: 2px;
+  }
+}
+
+/* lg */
+@media (max-width: 1024px) {
+  .container {
+    max-width: 1000px;
+  }
+  .table-container-content {
+    flex-basis: 350px;
+    padding: 10px;
+    gap: 30px;
+    border: 2px;
+  }
+  .table-container-content a {
+    font-size: 18px;
+  }
+  containerbawah {
+    gap: 50px 50px;
+    padding: 100px 50px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    box-sizing: border-box;
+  }
+
+  .containerbawah .card {
+    width: 325px;
+    height: 300px;
+    border-radius: 25px;
+    transition: 0.4s;
+    box-shadow: 0 35px 80px rgba(0, 0, 0, 0.15);
+    background: white;
+    position: relative;
+  }
+
+  .containerbawah .card:hover {
+    height: 400px;
+  }
+
+  .containerbawah .card .imgbx {
+    position: absolute;
+    top: 15px;
+    width: 280px;
+    height: 220px;
+    background: #333;
+    border-radius: 10px;
+    transition: 0.6s;
+    margin-left: 27px;
+  }
+}
+
+/* dibawah sini nanti ubah sama popup nav-bar */
+/* tablet */
+@media (max-width: 1000px) {
+  .container {
+    max-width: 768px;
+  }
+  .smaller-h2 {
+    font-size: 2.75rem;
+  }
+}
+/* md */
+@media (max-width: 768px) {
+  .container {
+    max-width: 640px;
+  }
+}
+
+/* sm */
+@media (max-width: 640px) {
+  .container {
+    max-width: 475px;
+  }
+}
+
+/* xs */
+@media (max-width: 475px) {
+  .container {
+    width: 100%;
+  }
+}
